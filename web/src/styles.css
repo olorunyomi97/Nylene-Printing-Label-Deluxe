@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Screen background close to image */
+body {
+  background-color: #cfe9e3;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+}
+
